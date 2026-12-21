@@ -1,1 +1,132 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    background-color: #fd0000;
+
+}
+
+
+
+.frame-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg,
+            #080B1A 0%,
+            #17102F 50%,
+            #061B35 100%);
+
+}
+
+
+.edge {
+    position: absolute;
+}
+
+/* نوار بالا (آبی) */
+.edge-top {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 15%;
+    background: url("minecraft_panel.png") center / 100% 100% no-repeat;
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 15% 100%);
+    border-radius: 300px;
+
+}
+
+/* نوار پایین (سبز) */
+.edge-bottom {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 15%;
+    background-color: #4CAF50;
+    background: url("download.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    clip-path: polygon(15% 0, 85% 0, 100% 100%, 0 100%);
+    border-radius: 300px;
+}
+
+/* نوار چپ (نارنجی) */
+.edge-left {
+    top: 0;
+    left: 0;
+    width: 15%;
+    height: 100%;
+    background-color: rgb(255, 153, 0);
+    background-image: url(call_of_duty_panel.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left;
+    clip-path: polygon(0 0, 100% 15%, 100% 85%, 0 100%);
+    border-radius: 71px;
+}
+
+/* نوار راست (بنفش) */
+.edge-right {
+    top: 0;
+    right: 0;
+    width: 15%;
+    height: 100%;
+    background-color: #2b1055;
+    background-image: url(download\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 85%);
+    border-radius: 71px;
+}
+
+.box-black {
+    padding: 20px;
+    background: linear-gradient(115deg,
+            #18072F,
+            #101B42,
+            #063B60);
+    border: 2px solid #812BFF;
+    border-radius: 30px;
+
+    box-shadow:
+        0 0 15px #7200FF,
+        inset 0 0 25px rgba(0, 150, 255, 0.12);
+    width: 1370px;
+    height: 685px;
+
+}
+
+.div-p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+}
+
+.btn-meno {
+    background: #ffffff;
+    border: 2px solid #9D00FF;
+    border-radius: 999px;
+    width: 100px;
+    padding: 5px 10px;
+}
+.meno{
+    width: 102px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
